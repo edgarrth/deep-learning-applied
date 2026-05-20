@@ -1,41 +1,4 @@
-Proyecto DeepLearning - Workbooks Fintech
-=======================================
-
-Checklist
----------
-- [x] Documentar cada workbook (notebook) presente en `src/`.
-- [x] Indicar tecnologías y librerías principales usadas.
-- [x] Instrucciones mínimas para preparar el entorno y ejecutar los notebooks.
-
-Resumen del proyecto
----------------------
-Este repositorio contiene una colección de notebooks (workbooks) con ejemplos didácticos de modelos de deep learning aplicados a casos fintech (riesgo crediticio, detección de fraude, forecasting, visión, NLP, etc.). Los datasets son sintéticos y generados dentro de cada notebook para facilitar la experimentación sin datos externos.
-
-Cómo usar
----------
-1. Abrir los notebooks con Jupyter Notebook / JupyterLab o ejecutar desde VS Code / PyCharm (soporte integrado para notebooks).
-2. Instalar dependencias (ver sección "Instalación").
-
-Instalación (recomendado)
--------------------------
-Se recomienda crear un entorno virtual y luego instalar las dependencias. Ejemplo en PowerShell (Windows):
-
-```powershell
-python -m venv .venv; \
-.\.venv\Scripts\Activate.ps1; \
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
-```
-
-Si no tienes `requirements.txt`, puedes instalar las dependencias principales con:
-
-```powershell
-python -m pip install numpy pandas matplotlib scikit-learn torch notebook
-```
-
-Notas:
-- `torch` puede requerir una versión específica para tu GPU/CPU; visita https://pytorch.org para escoger la variante correcta.
-- Algunos notebooks recomiendan (pero no requieren) librerías de grafos como `torch-geometric` o `dgl` para implementaciones GNN más avanzadas.
+Laboratorio de Deep Learning aplicado con proyectos reales de fintech, detección de fraude, forecasting, NLP, computer vision, graph AI y observabilidad inteligente.
 
 Estructura y descripción de los notebooks
 ----------------------------------------
@@ -106,12 +69,5 @@ torch>=1.8
 notebook
 ```
 
-Si deseas que genere automáticamente un `requirements.txt` o incluya instrucciones para configurar `pyproject.toml` / `poetry`, dímelo y lo añado.
-
-Contacto
---------
-Si necesitas que documente más a fondo un notebook en particular, que añada ejemplos de ejecución, o que genere tests o scripts reproducibles (por ejemplo `train.py`), indícalo y lo implemento.
-
-Fin del README
 
 
